@@ -13,7 +13,7 @@ src/
 │       │   ├── userCreate.useCase.ts
 │       │   └── user.service.ts
 │       ├── domain/
-│       │   ├── user.entity.ts
+│       │   ├── user.schema.ts
 │       │   └── user.repository.ts
 │       └── infrastructure/
 │           ├── user.constroller.ts
